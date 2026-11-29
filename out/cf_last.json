@@ -1,6 +1,6 @@
 {
-  "time": "2026-11-29 15:30:05",
-  "session": "day",
+  "time": "2026-11-29 21:00:09",
+  "session": "night",
   "live": false,
   "chains": {
     "合成橡胶": 1.8595651542021698,
@@ -33,35 +33,71 @@
       "sym": "MA2610",
       "chain": "煤化工-氯碱",
       "chainAvg": 0.458681804695833,
-      "bars": 0
+      "bars": 2
     },
     {
       "name": "豆粕",
       "sym": "M2701",
       "chain": "油脂油料",
       "chainAvg": 1.4309926771407366,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3178,
+        3189
+      ],
+      "price": 3195,
+      "state": "上破",
+      "atr60": 15,
+      "risk": 150,
+      "allow": "多",
+      "barAgeMin": 2760.3,
+      "fresh": false,
+      "note": "突破已非新发生（bar 收盘 2760.3 分钟前）→ 不重复推送"
     },
     {
       "name": "螺纹",
       "sym": "RB2701",
       "chain": "黑色-成材",
       "chainAvg": 0.6360428890476832,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3062,
+        3078
+      ],
+      "price": 3082,
+      "state": "上破",
+      "atr60": 13.285714285714286,
+      "risk": 133,
+      "allow": "多",
+      "barAgeMin": 2760.3,
+      "fresh": false,
+      "note": "突破已非新发生（bar 收盘 2760.3 分钟前）→ 不重复推送"
     },
     {
       "name": "热卷",
       "sym": "HC2701",
       "chain": "黑色-成材",
       "chainAvg": 0.6360428890476832,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3171,
+        3184
+      ],
+      "price": 3199,
+      "state": "上破",
+      "atr60": 17.571428571428573,
+      "risk": 176,
+      "allow": "多",
+      "barAgeMin": 2760.4,
+      "fresh": false,
+      "note": "突破已非新发生（bar 收盘 2760.4 分钟前）→ 不重复推送"
     },
     {
       "name": "淀粉",
       "sym": "CS2611",
       "chain": "玉米-淀粉-养殖",
       "chainAvg": -0.4155124653739628,
-      "bars": 0
+      "bars": 1
     }
   ],
   "signals": [],
