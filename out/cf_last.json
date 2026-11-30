@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30 11:30:09",
+  "time": "2026-11-30 12:00:09",
   "session": "day",
   "live": true,
   "chains": {
@@ -45,14 +45,13 @@
         3179,
         3195
       ],
-      "price": 3196,
-      "state": "上破",
+      "price": 3194,
+      "state": "区间内",
       "atr60": 13.357142857142858,
       "risk": 134,
       "allow": "多",
-      "barAgeMin": 0.2,
-      "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.2 分钟前）→ 不重复推送"
+      "barAgeMin": 30.2,
+      "fresh": false
     },
     {
       "name": "螺纹",
@@ -64,12 +63,12 @@
         3063,
         3081
       ],
-      "price": 3073,
+      "price": 3075,
       "state": "区间内",
-      "atr60": 13,
-      "risk": 130,
+      "atr60": 13.214285714285714,
+      "risk": 132,
       "allow": "多",
-      "barAgeMin": 0.2,
+      "barAgeMin": 30.2,
       "fresh": false
     },
     {
@@ -84,10 +83,10 @@
       ],
       "price": 3194,
       "state": "区间内",
-      "atr60": 16.357142857142858,
+      "atr60": 16.428571428571427,
       "risk": 164,
       "allow": "多",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false
     },
     {
