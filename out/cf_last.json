@@ -1,7 +1,7 @@
 {
-  "time": "2026-11-30 15:00:09",
+  "time": "2026-11-30 15:30:09",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "烯烃链": 3.2028603380676035,
     "合成橡胶": 2.206880142179731,
@@ -50,8 +50,9 @@
       "atr60": 14,
       "risk": 140,
       "allow": "多",
-      "barAgeMin": 0.2,
-      "fresh": true
+      "barAgeMin": 30.2,
+      "fresh": false,
+      "note": "突破已非新发生（bar 收盘 30.2 分钟前）→ 不重复推送"
     },
     {
       "name": "螺纹",
@@ -61,14 +62,14 @@
       "bars": 15,
       "range": [
         3063,
-        3081
+        3083
       ],
-      "price": 3072,
+      "price": 3073,
       "state": "区间内",
       "atr60": 13.428571428571429,
       "risk": 134,
       "allow": "多",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.2,
       "fresh": false
     },
     {
@@ -81,12 +82,12 @@
         3182,
         3199
       ],
-      "price": 3195,
+      "price": 3191,
       "state": "区间内",
       "atr60": 16.071428571428573,
       "risk": 161,
       "allow": "多",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false
     },
     {
@@ -97,27 +98,6 @@
       "bars": 0
     }
   ],
-  "signals": [
-    {
-      "name": "豆粕",
-      "sym": "M2701",
-      "want": "多",
-      "px": 3197,
-      "stop": 3183,
-      "tgt": 3218,
-      "risk": 140,
-      "chain": "油脂油料",
-      "chainAvg": 1.4624716672152283
-    }
-  ],
-  "pushes": [
-    {
-      "name": "豆粕",
-      "result": "ok"
-    },
-    {
-      "name": "daily",
-      "result": "ok"
-    }
-  ]
+  "signals": [],
+  "pushes": []
 }
