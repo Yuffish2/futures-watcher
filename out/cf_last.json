@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01 12:00:47",
+  "time": "2026-12-01 12:30:47",
   "session": "day",
   "live": true,
   "chains": {
@@ -50,7 +50,7 @@
       "atr60": 14.214285714285714,
       "risk": 142,
       "allow": "多",
-      "barAgeMin": 30.8,
+      "barAgeMin": 60.9,
       "fresh": false
     },
     {
@@ -68,7 +68,7 @@
       "atr60": 12.5,
       "risk": 125,
       "allow": "多",
-      "barAgeMin": 30.9,
+      "barAgeMin": 60.9,
       "fresh": false
     },
     {
@@ -86,9 +86,9 @@
       "atr60": 14.071428571428571,
       "risk": 141,
       "allow": "多",
-      "barAgeMin": 30.9,
+      "barAgeMin": 60.9,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 30.9 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 60.9 分钟前）→ 不重复推送"
     },
     {
       "name": "淀粉",
