@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-02 12:30:47",
+  "time": "2026-12-02 13:00:47",
   "session": "day",
   "live": true,
   "chains": {
@@ -50,9 +50,9 @@
       "atr60": 13.5,
       "risk": 135,
       "allow": "多",
-      "barAgeMin": 60.9,
+      "barAgeMin": 90.9,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 60.9 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 90.9 分钟前）→ 不重复推送"
     },
     {
       "name": "螺纹",
@@ -69,7 +69,7 @@
       "atr60": 9.285714285714286,
       "risk": 93,
       "allow": "多",
-      "barAgeMin": 60.9,
+      "barAgeMin": 90.9,
       "fresh": false
     },
     {
@@ -87,7 +87,7 @@
       "atr60": 10.5,
       "risk": 105,
       "allow": "多",
-      "barAgeMin": 60.9,
+      "barAgeMin": 90.9,
       "fresh": false
     },
     {
