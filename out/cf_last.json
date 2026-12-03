@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-03 15:00:32",
+  "time": "2026-12-03 15:30:32",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "新能源金属": 2.5486561631139937,
     "烯烃链": 2.05959405933794,
@@ -45,12 +45,12 @@
         3238,
         3246
       ],
-      "price": 3232,
+      "price": 3233,
       "state": "下破",
       "atr60": 13.285714285714286,
       "risk": 133,
       "allow": "多",
-      "barAgeMin": 0.6,
+      "barAgeMin": 30.6,
       "fresh": false,
       "note": "链条反向 → 放弃"
     },
@@ -64,12 +64,12 @@
         3077,
         3083
       ],
-      "price": 3082,
+      "price": 3079,
       "state": "区间内",
-      "atr60": 8.428571428571429,
-      "risk": 84,
+      "atr60": 8.571428571428571,
+      "risk": 86,
       "allow": "空",
-      "barAgeMin": 0.7,
+      "barAgeMin": 30.7,
       "fresh": false
     },
     {
@@ -82,12 +82,12 @@
         3188,
         3199
       ],
-      "price": 3195,
+      "price": 3194,
       "state": "区间内",
       "atr60": 11.142857142857142,
       "risk": 111,
       "allow": "空",
-      "barAgeMin": 0.7,
+      "barAgeMin": 30.8,
       "fresh": false
     },
     {
@@ -99,10 +99,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "fail"
-    }
-  ]
+  "pushes": []
 }
