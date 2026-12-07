@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-07 15:00:10",
+  "time": "2026-12-07 15:30:10",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "合成橡胶": 2.614339070839881,
     "贵金属": 1.3906360653137884,
@@ -50,8 +50,8 @@
       "atr60": 14.571428571428571,
       "risk": 146,
       "allow": "多",
-      "barAgeMin": 0.2,
-      "fresh": true,
+      "barAgeMin": 30.3,
+      "fresh": false,
       "note": "链条反向 → 放弃"
     },
     {
@@ -64,12 +64,12 @@
         3068,
         3078
       ],
-      "price": 3068,
+      "price": 3070,
       "state": "区间内",
       "atr60": 8.857142857142858,
       "risk": 89,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false
     },
     {
@@ -82,14 +82,14 @@
         3171,
         3186
       ],
-      "price": 3159,
+      "price": 3160,
       "state": "下破",
       "atr60": 13.142857142857142,
       "risk": 131,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.3 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.3 分钟前）→ 不重复推送"
     },
     {
       "name": "淀粉",
@@ -100,10 +100,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "fail"
-    }
-  ]
+  "pushes": []
 }
