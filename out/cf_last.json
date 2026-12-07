@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-07 11:30:10",
+  "time": "2026-12-07 12:00:10",
   "session": "day",
   "live": true,
   "chains": {
@@ -45,12 +45,12 @@
         3170,
         3180
       ],
-      "price": 3163,
+      "price": 3164,
       "state": "下破",
       "atr60": 15.214285714285714,
       "risk": 152,
       "allow": "多",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.2,
       "fresh": false,
       "note": "链条反向 → 放弃"
     },
@@ -64,12 +64,12 @@
         3068,
         3078
       ],
-      "price": 3075,
+      "price": 3076,
       "state": "区间内",
       "atr60": 8.142857142857142,
       "risk": 81,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.2,
       "fresh": false
     },
     {
@@ -87,7 +87,7 @@
       "atr60": 11.714285714285714,
       "risk": 117,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false
     },
     {
