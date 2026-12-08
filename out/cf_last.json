@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-08 15:00:10",
+  "time": "2026-12-08 15:30:10",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "合成橡胶": 2.51221886421763,
     "新能源-硅": 1.370197546508306,
@@ -50,7 +50,7 @@
       "atr60": 14.5,
       "risk": 145,
       "allow": "多",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.2,
       "fresh": false
     },
     {
@@ -68,9 +68,9 @@
       "atr60": 8.857142857142858,
       "risk": 89,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.3 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.3 分钟前）→ 不重复推送"
     },
     {
       "name": "热卷",
@@ -87,7 +87,7 @@
       "atr60": 12.428571428571429,
       "risk": 124,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false
     },
     {
@@ -99,10 +99,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "fail"
-    }
-  ]
+  "pushes": []
 }
