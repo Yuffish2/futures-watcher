@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-10 12:30:10",
+  "time": "2026-12-10 13:00:10",
   "session": "day",
   "live": true,
   "chains": {
@@ -50,7 +50,7 @@
       "atr60": 13.285714285714286,
       "risk": 133,
       "allow": "多",
-      "barAgeMin": 60.2,
+      "barAgeMin": 90.3,
       "fresh": false
     },
     {
@@ -68,7 +68,7 @@
       "atr60": 8.357142857142858,
       "risk": 84,
       "allow": "空",
-      "barAgeMin": 60.2,
+      "barAgeMin": 90.3,
       "fresh": false
     },
     {
@@ -86,7 +86,7 @@
       "atr60": 9.142857142857142,
       "risk": 91,
       "allow": "空",
-      "barAgeMin": 60.3,
+      "barAgeMin": 90.3,
       "fresh": false
     },
     {
