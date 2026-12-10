@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-10 15:00:10",
+  "time": "2026-12-10 15:30:10",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "合成橡胶": 2.0332136979271165,
     "烯烃链": 2.017642681714612,
@@ -50,7 +50,7 @@
       "atr60": 13.5,
       "risk": 135,
       "allow": "多",
-      "barAgeMin": 0.2,
+      "barAgeMin": 30.2,
       "fresh": false
     },
     {
@@ -68,9 +68,9 @@
       "atr60": 8.428571428571429,
       "risk": 84,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.3 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.3 分钟前）→ 不重复推送"
     },
     {
       "name": "热卷",
@@ -82,14 +82,14 @@
         3150,
         3163
       ],
-      "price": 3138,
+      "price": 3137,
       "state": "下破",
       "atr60": 9.785714285714286,
       "risk": 98,
       "allow": "空",
-      "barAgeMin": 0.3,
+      "barAgeMin": 30.3,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.3 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.3 分钟前）→ 不重复推送"
     },
     {
       "name": "淀粉",
@@ -100,10 +100,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "fail"
-    }
-  ]
+  "pushes": []
 }
