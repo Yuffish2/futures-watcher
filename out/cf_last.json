@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-13 14:30:54",
-  "session": "day",
+  "time": "2026-12-13 22:30:54",
+  "session": "night",
   "live": false,
   "chains": {
     "软商品-果": 1.8949177897433778,
@@ -33,35 +33,69 @@
       "sym": "MA2610",
       "chain": "煤化工-氯碱",
       "chainAvg": 0.08394366353897453,
-      "bars": 0
+      "bars": 2
     },
     {
       "name": "豆粕",
       "sym": "M2701",
       "chain": "油脂油料",
       "chainAvg": 1.0359172462909547,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3158,
+        3168
+      ],
+      "price": 3157,
+      "state": "下破",
+      "atr60": 13.642857142857142,
+      "risk": 136,
+      "allow": "多",
+      "barAgeMin": 2850.9,
+      "fresh": false,
+      "note": "链条反向 → 放弃"
     },
     {
       "name": "螺纹",
       "sym": "RB2701",
       "chain": "黑色-成材",
       "chainAvg": -0.32264446092842847,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3029,
+        3043
+      ],
+      "price": 3038,
+      "state": "区间内",
+      "atr60": 9.071428571428571,
+      "risk": 91,
+      "allow": "空",
+      "barAgeMin": 2851,
+      "fresh": false
     },
     {
       "name": "热卷",
       "sym": "HC2701",
       "chain": "黑色-成材",
       "chainAvg": -0.32264446092842847,
-      "bars": 0
+      "bars": 8,
+      "range": [
+        3090,
+        3108
+      ],
+      "price": 3104,
+      "state": "区间内",
+      "atr60": 11.071428571428571,
+      "risk": 111,
+      "allow": "空",
+      "barAgeMin": 2851,
+      "fresh": false
     },
     {
       "name": "淀粉",
       "sym": "CS2611",
       "chain": "玉米-淀粉-养殖",
       "chainAvg": -0.4155124653739628,
-      "bars": 0
+      "bars": 1
     }
   ],
   "signals": [],
