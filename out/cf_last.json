@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-15 15:00:39",
+  "time": "2026-12-15 15:30:39",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "烯烃链": 2.357936462469268,
     "合成橡胶": 2.0079240149567634,
@@ -50,7 +50,7 @@
       "atr60": 13.428571428571429,
       "risk": 134,
       "allow": "多",
-      "barAgeMin": 0.8,
+      "barAgeMin": 30.8,
       "fresh": false,
       "note": "链条反向 → 放弃"
     },
@@ -69,7 +69,7 @@
       "atr60": 9.714285714285714,
       "risk": 97,
       "allow": "多",
-      "barAgeMin": 0.8,
+      "barAgeMin": 30.8,
       "fresh": false
     },
     {
@@ -87,7 +87,7 @@
       "atr60": 11,
       "risk": 110,
       "allow": "多",
-      "barAgeMin": 0.9,
+      "barAgeMin": 30.8,
       "fresh": false
     },
     {
@@ -99,10 +99,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "ok"
-    }
-  ]
+  "pushes": []
 }
