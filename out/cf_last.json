@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15 12:00:39",
+  "time": "2026-12-15 12:30:39",
   "session": "day",
   "live": true,
   "chains": {
@@ -50,7 +50,7 @@
       "atr60": 13.785714285714286,
       "risk": 138,
       "allow": "多",
-      "barAgeMin": 30.7,
+      "barAgeMin": 60.7,
       "fresh": false,
       "note": "链条反向 → 放弃"
     },
@@ -69,9 +69,9 @@
       "atr60": 9.642857142857142,
       "risk": 96,
       "allow": "空",
-      "barAgeMin": 30.7,
+      "barAgeMin": 60.8,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 30.7 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 60.8 分钟前）→ 不重复推送"
     },
     {
       "name": "热卷",
@@ -88,7 +88,7 @@
       "atr60": 10.857142857142858,
       "risk": 109,
       "allow": "空",
-      "barAgeMin": 30.8,
+      "barAgeMin": 60.8,
       "fresh": false
     },
     {
