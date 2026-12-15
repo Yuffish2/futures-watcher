@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15 11:30:39",
+  "time": "2026-12-15 12:00:39",
   "session": "day",
   "live": true,
   "chains": {
@@ -45,12 +45,12 @@
         3097,
         3120
       ],
-      "price": 3094,
+      "price": 3093,
       "state": "下破",
       "atr60": 13.785714285714286,
       "risk": 138,
       "allow": "多",
-      "barAgeMin": 0.7,
+      "barAgeMin": 30.7,
       "fresh": false,
       "note": "链条反向 → 放弃"
     },
@@ -69,8 +69,9 @@
       "atr60": 9.642857142857142,
       "risk": 96,
       "allow": "空",
-      "barAgeMin": 0.8,
-      "fresh": true
+      "barAgeMin": 30.7,
+      "fresh": false,
+      "note": "突破已非新发生（bar 收盘 30.7 分钟前）→ 不重复推送"
     },
     {
       "name": "热卷",
@@ -82,12 +83,12 @@
         3082,
         3098
       ],
-      "price": 3086,
+      "price": 3088,
       "state": "区间内",
       "atr60": 10.857142857142858,
       "risk": 109,
       "allow": "空",
-      "barAgeMin": 0.8,
+      "barAgeMin": 30.8,
       "fresh": false
     },
     {
@@ -98,23 +99,6 @@
       "bars": 0
     }
   ],
-  "signals": [
-    {
-      "name": "螺纹",
-      "sym": "RB2701",
-      "want": "空",
-      "px": 3020,
-      "stop": 3029.6428571428573,
-      "tgt": 3005.535714285714,
-      "risk": 96,
-      "chain": "黑色-成材",
-      "chainAvg": -0.19573025007009193
-    }
-  ],
-  "pushes": [
-    {
-      "name": "螺纹",
-      "result": "ok"
-    }
-  ]
+  "signals": [],
+  "pushes": []
 }
