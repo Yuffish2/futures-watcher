@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-16 15:00:00",
+  "time": "2026-12-16 15:30:00",
   "session": "day",
-  "live": true,
+  "live": false,
   "chains": {
     "新能源金属": 4.581212401665891,
     "烯烃链": 2.7096748669212487,
@@ -50,9 +50,9 @@
       "atr60": 15.642857142857142,
       "risk": 156,
       "allow": "多",
-      "barAgeMin": 0.1,
+      "barAgeMin": 30.1,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.1 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.1 分钟前）→ 不重复推送"
     },
     {
       "name": "螺纹",
@@ -64,13 +64,14 @@
         3040,
         3045
       ],
-      "price": 3040,
-      "state": "区间内",
+      "price": 3038,
+      "state": "下破",
       "atr60": 10.214285714285714,
       "risk": 102,
       "allow": "多",
-      "barAgeMin": 0.1,
-      "fresh": false
+      "barAgeMin": 30.1,
+      "fresh": false,
+      "note": "链条反向 → 放弃"
     },
     {
       "name": "热卷",
@@ -87,9 +88,9 @@
       "atr60": 13.785714285714286,
       "risk": 138,
       "allow": "多",
-      "barAgeMin": 0.1,
+      "barAgeMin": 30.1,
       "fresh": false,
-      "note": "突破已非新发生（bar 收盘 0.1 分钟前）→ 不重复推送"
+      "note": "突破已非新发生（bar 收盘 30.1 分钟前）→ 不重复推送"
     },
     {
       "name": "淀粉",
@@ -100,10 +101,5 @@
     }
   ],
   "signals": [],
-  "pushes": [
-    {
-      "name": "daily",
-      "result": "fail"
-    }
-  ]
+  "pushes": []
 }
